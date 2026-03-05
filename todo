@@ -9,8 +9,13 @@
                   .env 
                   .index.html
 
-Avant de faire commit Il faut le :  .gitignore (dans gitignore atao ao .env)
+Avant de faire statig area  Il faut le :  .gitignore (dans gitignore atao ao .env)
                                     .env 
                                     .index.html
                                 
+2 - Commit : Valider Changement 
+module - fonctionnalite - titre bref description
+par exemple : git commit -m "[initialisation] [accueil] creation index.html"
 
+connecte reposotory amLocal(GitHub Local) : 
+git remote add origin https://github.com/tolojanaharytsilaviniaina-netizen/Test-Git.git
