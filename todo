@@ -1,0 +1,16 @@
+ TD1 - Git flow en 
+ 
+ Ref : Misy branche sy tag 
+
+ 
+ 1 - Creer depot local depuis commande  : 
+  git init 
+  creer fichier : .gitignore (dans gitignore atao ao .env)
+                  .env 
+                  .index.html
+
+Avant de faire commit Il faut le :  .gitignore (dans gitignore atao ao .env)
+                                    .env 
+                                    .index.html
+                                
+
