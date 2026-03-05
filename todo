@@ -19,3 +19,8 @@ par exemple : git commit -m "[initialisation] [accueil] creation index.html"
 
 connecte reposotory amLocal(GitHub Local) : 
 git remote add origin https://github.com/tolojanaharytsilaviniaina-netizen/Test-Git.git
+
+
+
+Mamafa branche :
+ git branch -D push
