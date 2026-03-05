@@ -24,3 +24,14 @@ git remote add origin https://github.com/tolojanaharytsilaviniaina-netizen/Test-
 
 Mamafa branche :
  git branch -D push
+
+
+2-1 Aller sur un Branche :
+git switch feature-2
+2-2 Verification qu'on est sur le branche :
+git branch
+2-3 Ajouter fichier sur le branche :
+git add home.html
+
+2-4 push sur GitHUB : 
+git push -u origin feature-2
