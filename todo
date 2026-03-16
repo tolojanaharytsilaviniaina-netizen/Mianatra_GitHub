@@ -65,5 +65,8 @@ Creer Branche : git checkout -b feature-ajout
                 git branch
                 git add .
                 git commit -m "Ajout nouvelle fonctionnalité"
-                git push origin feature-ajout
+                git push origin feature-ajout   
+
+
+Manandrana git fetch zah io amzao ; 
                 
