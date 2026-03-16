@@ -26,12 +26,44 @@ Mamafa branche :
  git branch -D push
 
 
+2-0 creer Branche :
+    git branch feature/feature-3 (feature : Conversation pour Toute les branches de fonctionnalité)
 2-1 Aller sur un Branche :
-git switch feature-2
+    git switch feature/feature-3
 2-2 Verification qu'on est sur le branche :
-git branch
-2-3 Ajouter fichier sur le branche :
-git add home.html
-
+    git branch
+2-3 Ajouter fichier au commit :h
+    git add home.html
+2-4 commit Branche :
+    git commit -m "[feature-3] ajout nouvelle fonctionnalité"
 2-4 push sur GitHUB : 
-git push -u origin feature-2
+    git push -u origin feature-3
+
+
+J'ai modfier Quelque Chose 
+Apres modifiecation :
+git add .
+git commit -m "Ajout nouvelle fonctionnalité"
+
+Envoyer le branche sur : git push origin feature-ajout
+
+Et apres : Merge pull request
+           Confirm merge 
+           Puis : git push origin feature-ajout
+
+
+
+git init
+git add .  
+git commit -m "Premier commit"
+git remote add origin https://github.com/tolojanaharytsilaviniaina-netizen/Gestion_Note.git
+git branch -M main
+
+
+Creer Branche : git checkout -b feature-ajout
+                git push origin feature-ajout 
+                git branch
+                git add .
+                git commit -m "Ajout nouvelle fonctionnalité"
+                git push origin feature-ajout
+                
